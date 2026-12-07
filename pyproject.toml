@@ -14,7 +14,7 @@ authors = [
     { name = "Jiayu Zhao", email = "jiayz@mail.ustc.edu.cn" }
 ]
 readme = "README.md"
-license = { text = "MIT" }
+license = { file = "LICENSE" }
 requires-python = ">=3.10,<3.14"
 
 dependencies = [
