@@ -1,3 +1,5 @@
+> **Official repository:** [ntuliuteam/BitsMoE](https://github.com/ntuliuteam/BitsMoE). From 7 December 2026, BitsMoE is released under the [NTU license](LICENSE) for non-commercial use.
+
 # BitsMoE: Cost-Aware Bit Allocation in Spectral Space for MoE LLM Quantization
 
 <p align="center">
@@ -8,7 +10,7 @@
     <a href="https://arxiv.org/abs/2606.00079"><img src="https://img.shields.io/badge/arXiv-2606.00079-b31b1b.svg" alt="Paper"></a>
     <a href="https://huggingface.co/zjiayu064"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-yellow" alt="Models"></a>
     <a href="https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html"><img src="https://img.shields.io/badge/Paper%20License-arXiv%20non--exclusive%201.0-lightgrey.svg" alt="Paper License"></a>
-    <a href="https://opensource.org/license/mit/"><img src="https://img.shields.io/badge/Code%20License-MIT-blue.svg" alt="Code License"></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/Code%20License-NTU%20(non--commercial)-blue.svg" alt="Code License"></a>
 </p>
 
 <p align="center">
@@ -234,7 +236,8 @@ Status: **Coming soon**.
 
 ## License
 
-- Code repository: MIT
+- Code repository: [NTU license](LICENSE), non-commercial use, from 7 December 2026. Copies obtained before that date keep the license they were obtained under.
+- Third-party code: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
 - Paper (arXiv): arXiv.org perpetual, non-exclusive license 1.0
 
 <a id="citation"></a>
